@@ -3,8 +3,6 @@
 	"private": false,
 	"version": "2.1.2",
 	"type": "module",
-	"main": "./dist/index.cjs",
-	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"homepage": "https://raster.app",
 	"author": "Raster <hello@raster.app>",
@@ -13,13 +11,15 @@
 		".": {
 			"types": "./dist/index.d.ts",
 			"import": "./dist/index.js",
-			"require": "./dist/index.cjs",
 			"default": "./dist/index.js"
 		}
 	},
 	"files": [
 		"dist"
 	],
+	"engines": {
+		"node": ">=22.12"
+	},
 	"license": "MIT",
 	"keywords": [
 		"sanity",
@@ -45,28 +45,28 @@
 	},
 	"dependencies": {
 		"@raster-app/react": "0.2.1",
-		"@sanity/icons": "^3.7.4 || ^5.2.2"
+		"@sanity/icons": "^3.7.4 || ^5.2.2",
+		"@sanity/ui": "^3.0.0 || ^4.0.0"
 	},
 	"peerDependencies": {
-		"@sanity/ui": "^3.0.0 || ^4.0.0",
-		"react": "^19",
-		"react-dom": "^19",
-		"sanity": "^4.2.0 || ^5.0.0 || ^6.0.0"
+		"react": "^19.2.2",
+		"react-dom": "^19.2.2",
+		"sanity": "^6.27.0 || ^7.0.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.14",
-		"@sanity/plugin-kit": "^3.1.10",
-		"@sanity/ui": "^4.2.3",
+		"@sanity/pkg-utils": "^14.3.5",
+		"@sanity/plugin-kit": "^12.0.0",
 		"@types/node": "^20.11.17",
 		"@types/react": "^19.3.0",
 		"@types/react-dom": "^19.3.0",
 		"@vitejs/plugin-react": "^4.3.4",
-		"react": "^19.2.0",
-		"react-dom": "^19.2.0",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
 		"react-is": "^19.2.0",
-		"sanity": "^6.16.0",
-		"styled-components": "^6.1.18",
-		"typescript": "5.7.x",
+		"sanity": "^7.0.0",
+		"styled-components": "^6.7.0",
+		"typescript": "6.0.x",
 		"vite": "^5.1.0",
 		"vite-plugin-dts": "^4.5.3"
 	}
