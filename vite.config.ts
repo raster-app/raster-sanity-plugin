@@ -16,8 +16,8 @@ export default defineConfig({
 		lib: {
 			entry: resolve(__dirname, 'src/index.tsx'),
 			name: 'RasterSanityPlugin',
-			fileName: (format) => (format === 'cjs' ? 'index.cjs' : 'index.js'),
-			formats: ['es', 'cjs'],
+			fileName: () => 'index.js',
+			formats: ['es'],
 		},
 		rollupOptions: {
 			external: [
@@ -33,10 +33,6 @@ export default defineConfig({
 			output: [
 				{
 					format: 'es',
-					exports: 'named',
-				},
-				{
-					format: 'cjs',
 					exports: 'named',
 				},
 			],

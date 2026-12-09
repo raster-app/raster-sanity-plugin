@@ -11,7 +11,7 @@ browsing, uploads and upgrading from 1.x. Built on
 
 ## Installation
 
-Needs Sanity Studio 4.2 or later, React 19 and Node.js 22.12 or later.
+Needs Sanity Studio 6.27 or later, or Studio 7, React 19.2.2 or later and Node.js 22.12 or later.
 
 ```bash
 npm install @raster-app/sanity-plugin-raster
